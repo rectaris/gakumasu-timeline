@@ -1,0 +1,16 @@
+{
+  "copier_answers": {
+    "path": ".copier-answers.yml",
+    "previous_template_ref": "v1.2.1",
+    "sha256": "sha256:a12f3270019bbe871ac5442fa58fc3c90f09d8f595bc7f7235deacebf5ed3e68"
+  },
+  "migration_version": "v1.4.5",
+  "operation": "validation_witness_migration_snapshot",
+  "plans": [],
+  "pre_update_policy": {
+    "path": ".project-agent-workflow/docs/agent/SPEC_ORCHESTRATION.md",
+    "sha256": "sha256:c1f29dec9fe96cb5268d1f36a8788ed1dcba81cfd9e62826fe1fb950c28c43d6"
+  },
+  "schema_version": 1,
+  "source_head": "4638c461da64dbd18f2297f6cbd567fa77352863"
+}
