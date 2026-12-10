@@ -8,7 +8,7 @@ Agent entrypoint for `gakumasu-timeline`.
 - Use `.project-agent-workflow/docs/agent/spec-index.yaml` to select generic policy for the task.
 - Treat `.project-agent-workflow/` as Copier-managed and do not place project-specific facts there.
 - Read `docs/agent/PROJECT_POLICY.md` and any linked project-owned policy when it applies.
-- Track repository work under project-owned `docs/plan/`.
+- Record new repository work as an Issue, a pull request, and a completion record under project-owned `docs/work-log/`, following `.project-agent-workflow/docs/agent/SPEC_WORK_LOG.md`. Existing numbered plans under project-owned `docs/plan/` are pre-migration records; keep their lifecycle under the managed plan workflow and do not create new numbered plans for new work.
 
 ## Project-owned additions
 

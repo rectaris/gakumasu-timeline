@@ -5,3 +5,4 @@
 
 | Issue | 記録 | プルリクエスト | 完了日 | 結果 |
 | --- | --- | --- | --- | --- |
+| [#16](https://github.com/rectaris/gakumasu-timeline/issues/16) | [16-work-log-migration](2026-12/16-work-log-migration.md) | [#21](https://github.com/rectaris/gakumasu-timeline/pull/21) | 2026-12-10 | 完了 |
