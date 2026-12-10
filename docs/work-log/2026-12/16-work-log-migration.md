@@ -1,7 +1,7 @@
 # 番号付き plan から Issue + PR + 完了記録への移行
 
 - Issue: [#16](https://github.com/rectaris/gakumasu-timeline/issues/16)
-- プルリクエスト: [#21](https://github.com/rectaris/gakumasu-timeline/pull/21)
+- プルリクエスト: [#21](https://github.com/rectaris/gakumasu-timeline/pull/21), [#22](https://github.com/rectaris/gakumasu-timeline/pull/22)
 - 完了日: 2026-12-10
 - 結果: 完了
 - 記録の種別: 通常
