@@ -24,7 +24,7 @@
     "check:worker": "wrangler types --check --include-runtime false --strict-vars false --config wrangler.timeline.jsonc --env-file /dev/null && tsc -p workers/tsconfig.json --noEmit",
     "db:migrate:local": "wrangler d1 migrations apply gakumasu-timeline-prod --local --config wrangler.timeline.jsonc",
     "db:migrate:remote": "wrangler d1 migrations apply gakumasu-timeline-prod --remote --config wrangler.timeline.jsonc",
-    "deploy": "node -e \"console.error('Deployment is handled by GitHub Actions to rectaris/rectaris.github.io under /timeline/.'); process.exit(1)\"",
+    "deploy": "node -e \"console.error('Deployment is handled by Cloudflare Workers Builds on pushes to main. For a manual deploy, use npm run deploy:curiretas.'); process.exit(1)\"",
     "deploy:curiretas": "npm run build:curiretas && wrangler deploy --config wrangler.timeline.jsonc",
     "preview": "vite preview"
   },
