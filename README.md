@@ -4,13 +4,13 @@
 
 現在は、キャラクターやストーリーごとの出来事をレーンで示す「物語時系列」、ゲーム内の各コミュを1ノードとして関係を示す「物語イベント」、現実世界の日付で公式展開をたどる「学マス情報史」を表示できます。
 
-## 公開サイト（GitHub Pages）
+## 公開サイト
 
-このプロジェクトは GitHub Pages 上で動作することを前提としています。
+このプロジェクトは Cloudflare Workers 上で動作することを前提としています。
 
-- URL: `https://rectaris.github.io/timeline/`
-- 物語イベントMVP: `https://rectaris.github.io/timeline/?mode=story-graph`
-- 学マス情報史MVP: `https://rectaris.github.io/timeline/?mode=realworld`
+- URL: `https://curiretas.com/gakumastool/timeline/`
+- 物語イベントMVP: `https://curiretas.com/gakumastool/timeline/?mode=story-graph`
+- 学マス情報史MVP: `https://curiretas.com/gakumastool/timeline/?mode=realworld`
 
 ## 使い方（サイト操作）
 
@@ -130,7 +130,7 @@
 
 - Vue 3（SFC / `<script setup>`）
 - Vite
-- デプロイ: GitHub Actions から `rectaris.github.io/timeline/` へ publish
+- デプロイ: Cloudflare Workers Builds から `curiretas.com/gakumastool/timeline/` へ公開
 
 ## データの置き場所
 
