@@ -2,12 +2,10 @@
 
 ## 公開先
 
-移行中は、GitHub Pagesの現行URLとCloudflare Workersの新URLを並行して扱います。
+公開先は、Cloudflare WorkersのURLだけです。
 
-- 現行URL：`https://rectaris.github.io/timeline/`
-- 新URL：`https://curiretas.com/gakumastool/timeline/`
-
-新URLは、ルートポータルとCloudflareの経路設定を確認してから公開します。
+- 正規URL：`https://curiretas.com/gakumastool/timeline/`
+- 旧URL：`https://rectaris.github.io/timeline/` は、2026年12月9日に転送ページへ切り替えたため、正規URLへの転送だけを行います（リポジトリはアーカイブ済み）。
 
 ## Cloudflare Workers用の準備
 
@@ -20,7 +18,7 @@ npx wrangler deploy --dry-run --config wrangler.timeline.jsonc
 
 成果物のディレクトリ階層は、要求されるURLの `/gakumastool/timeline/` と一致させています。
 
-通常の `npm run build` は従来どおり `/timeline/` を対象とし、既存のGitHub Pages配信を変更しません。
+通常の `npm run build` は `/timeline/` を対象とするローカル確認用で、公開は行いません。
 
 `npm run deploy:curiretas` は実際のCloudflareデプロイを行うため、所有者が経路と切替時期を承認した後だけ実行します。
 
@@ -197,32 +195,3 @@ Workers Buildsは実行時に`WORKERS_CI=1`を設定します。`npm run verify`
 4. 検証が成功した場合だけ、Workers Buildsが `npm run deploy:curiretas` で本番Workerを更新します。
 5. Cloudflareのbuild logとGitHubのcheck runで対象commitを確認します。
 6. 新URLの3画面、直接の静的asset、ブラウザconsole、network errorを確認します。
-
-## GitHub Pages
-
-### 前提
-
-- 公開先は `rectaris.github.io` リポジトリ配下です
-  - main: `https://rectaris.github.io/timeline/`
-  - dev: `https://rectaris.github.io/timeline/dev/`
-- Vite の `base` は `rectaris.github.io` 配下の公開パスに合わせてあります
-  - `vite.config.js`: `base: '/timeline/'`
-- GitHub Actions から `rectaris/rectaris.github.io` へ publish します
-  - main branch: `.github/workflows/deploy-main.yml` -> `timeline/`
-  - dev/develop branch: `.github/workflows/deploy-dev.yml` -> `timeline/dev/`
-- Actions secret `RECTARIS_GITHUB_IO_TOKEN` には `rectaris/rectaris.github.io` へ push できる token を設定してください
-
-### コマンド
-
-- ビルド: `npm run build`
-  - `dist/` が生成されます
-- デプロイ: `main` または `dev` / `develop` への push で GitHub Actions が実行します
-  - `gakumasu-timeline` リポジトリ自身の Pages には publish しません
-  - `npm run deploy` は誤操作防止のため publish しません
-
-### よくある注意点
-
-- Pages の公開パスを変えたら、`vite.config.js` の `base` と `rectaris.github.io` 側のリンクも合わせて変更してください
-- `gakumasu-timeline` 側の Pages を有効にすると `https://rectaris.github.io/gakumasu-timeline/` が公開されます。正規 URL は `/timeline/` です
-- 404 になる場合は、`rectaris.github.io` 側に `timeline/` の成果物があるか、`vite.config.js` の `base` と一致しているかを確認してください
-- 新URLの公開前に、`curiretas.com` のルートWorkerが稼働していることと、`curiretas.com/gakumastool/timeline/*` がこのWorkerへ割り当てられていることを確認してください
