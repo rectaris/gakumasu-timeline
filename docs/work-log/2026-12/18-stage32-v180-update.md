@@ -1,7 +1,7 @@
 # テンプレート統一（Issue #18）段階3-2: v1.8.0 の取り込みと A-1 のそろえ直し
 
 - Issue: [#18](https://github.com/rectaris/gakumasu-timeline/issues/18)
-- プルリクエスト: （作成後に追記する）
+- プルリクエスト: [#31](https://github.com/rectaris/gakumasu-timeline/pull/31)
 - 完了日: 2026-12-17
 - 結果: 完了
 - 記録の種別: 通常
