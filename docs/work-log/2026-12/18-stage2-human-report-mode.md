@@ -1,7 +1,7 @@
 # テンプレート統一（Issue #18）段階2: human-report.py のモード差異をそろえる
 
 - Issue: [#18](https://github.com/rectaris/gakumasu-timeline/issues/18)
-- プルリクエスト: （作成後に追記する）
+- プルリクエスト: [#30](https://github.com/rectaris/gakumasu-timeline/pull/30)
 - 完了日: 2026-12-16
 - 結果: 完了
 - 記録の種別: 通常
