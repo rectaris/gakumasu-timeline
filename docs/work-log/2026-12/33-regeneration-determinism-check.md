@@ -1,7 +1,7 @@
 # データ生成を作り直したときに同じ結果になるかの検査
 
 - Issue: [#33](https://github.com/rectaris/gakumasu-timeline/issues/33)
-- プルリクエスト: （プルリクエスト作成後に追記する）
+- プルリクエスト: [#37](https://github.com/rectaris/gakumasu-timeline/pull/37)
 - 完了日: 2026-12-20
 - 結果: 完了
 - 記録の種別: 通常
